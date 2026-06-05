@@ -1,0 +1,6 @@
+{
+  "name": "BTech CSE Portfolio",
+  "description": "An interactive, colorful, and highly polished personal branding portfolio website for a B.Tech Computer Science and Engineering student.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
